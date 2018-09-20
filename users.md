@@ -1,5 +1,12 @@
+## 사용자 생성 API
+
 ### Post
 
-사용자 생성 API
+#### 성공 시 리턴
+{
+  "success": true,
+  "userId": 0    // USER_TB.ID
+}
 
+#### Validation
 1. 이메일은 중복 생성할 수 없다.
