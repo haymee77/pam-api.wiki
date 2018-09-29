@@ -27,5 +27,5 @@ $ sudo systemctl start api
 ### Swagger Editor
 ```
 $ swagger project edit
-$ swagger project edit -s    # linux 에서 브라우저 오픈 없이 실행할 때
+$ swagger project edit -s    # 브라우저 오픈 없이 실행할 때
 ```
